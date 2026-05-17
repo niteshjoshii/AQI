@@ -18,7 +18,7 @@ AQI Monitor is a web-based application that allows users to check the Air Qualit
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - HTML
 - CSS
@@ -38,7 +38,7 @@ AQI_MONITOR/
 
 ---
 
-## 📊 AQI Categories
+## AQI Categories
 
 The application classifies AQI into categories such as:
 
@@ -52,7 +52,7 @@ The application classifies AQI into categories such as:
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. User enters city name
 2. JavaScript fetches AQI data from WAQI API
